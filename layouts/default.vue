@@ -1,0 +1,1 @@
+<template><MainLayout/></template>

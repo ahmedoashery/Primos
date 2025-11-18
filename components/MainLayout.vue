@@ -1,0 +1,1 @@
+<template><div class='w-full h-full flex flex-col'><MDITabs/></div></template>
